@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/ionicons@5.5.2/dist/ionicons.js"></script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<main class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <img src="assets/images/my-avatar.png" class="avatar" />
+    <h1>Priyadharshini<br>Franklin</h1>
+    <span class="role">Web developer | UI/UX Designer</span>
+
+    <ul class="info">
+      <li><ion-icon name="mail"></ion-icon> priyalovestoyap@gmail.com</li>
+      <li><ion-icon name="call"></ion-icon> +91 82201 36610</li>
+      <li><ion-icon name="calendar"></ion-icon> March 04, 2005</li>
+      <li><ion-icon name="location"></ion-icon> Chennai, Tamil Nadu</li>
+    </ul>
+
+    <div class="socials">
+      <ion-icon name="logo-github"></ion-icon>
+      <ion-icon name="logo-linkedin"></ion-icon>
+      <ion-icon name="logo-instagram"></ion-icon>
+    </div>
+  </aside>
+
+  <!-- CONTENT -->
+  <section class="content">
+
+    <nav class="tabs">
+      <button class="tab active" data-page="about">About</button>
+      <button class="tab" data-page="resume">Resume</button>
+      <button class="tab" data-page="portfolio">Portfolio</button>
+      <button class="tab" data-page="blog">Blog</button>
+    </nav>
+
+    <!-- ABOUT -->
+    <section class="page active" id="about">
+      <h2>About Me</h2>
+      <span class="underline"></span>
+
+      <p>
+        Hey! I'm Priyadharshini. I work as a Frontend Developer and UI/UX Designer,
+        and I honestly love what I do. I spend most of my time designing clean
+        interfaces, building websites and figuring out how to make things feel
+        simple and smooth.
+      </p>
+
+      <h3>What I'm Doing</h3>
+
+      <div class="cards">
+        <div class="card">
+          <img src="assets/images/icon-design.svg">
+          <h4>UI/UX Design</h4>
+          <p>I design user-friendly, clean interfaces that feel good to use.</p>
+        </div>
+        <div class="card">
+          <img src="assets/images/icon-dev.svg">
+          <h4>Web Development</h4>
+          <p>I build responsive and smooth websites.</p>
+        </div>
+        <div class="card">
+          <img src="assets/images/icon-app.svg">
+          <h4>Prototyping</h4>
+          <p>I create simple clickable prototypes.</p>
+        </div>
+        <div class="card">
+          <img src="assets/images/icon-journal.svg">
+          <h4>Creative Writing</h4>
+          <p>I love journaling and writing little things.</p>
+        </div>
+      </div>
+
+      <h3>Tech & Tools</h3>
+      <div class="pill">HTML, CSS, JavaScript, Node.js, Figma, Git/GitHub, VS Code</div>
+    </section>
+
+    <!-- RESUME -->
+    <section class="page" id="resume">
+      <h2>Resume</h2>
+      <span class="underline"></span>
+
+      <h3>Education</h3>
+      <ul class="timeline">
+        <li>
+          <span>MCA – Madras University</span>
+          <small>2025 – Present</small>
+        </li>
+        <li>
+          <span>B.Sc Computer Science – SDNB Vaishnav</span>
+          <small>2022 – 2025</small>
+        </li>
+      </ul>
+
+      <h3>Experience</h3>
+      <ul class="timeline">
+        <li>
+          <span>Junior Developer – Vkan-V Solutions</span>
+          <small>2025 – Present</small>
+        </li>
+        <li>
+          <span>Full Stack Intern – Shash Solutions</span>
+          <small>2024</small>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="page" id="portfolio">
+      <h2>Portfolio</h2>
+      <span class="underline"></span>
+
+      <div class="projects">
+        <div class="project">
+          <img src="assets/images/aagaara.png">
+          <h4>Aagaara</h4>
+          <span>Web development</span>
+        </div>
+        <div class="project">
+          <img src="assets/images/stoic.png">
+          <h4>Stoic – Wellness App</h4>
+          <span>Mobile design</span>
+        </div>
+        <div class="project">
+          <img src="assets/images/dashboard.png">
+          <h4>Dashboard</h4>
+          <span>Web design</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="page" id="blog">
+      <h2>Blog</h2>
+      <span class="underline"></span>
+    </section>
+
+  </section>
+</main>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
